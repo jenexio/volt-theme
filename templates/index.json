@@ -1,0 +1,64 @@
+{
+  "sections": {
+    "hero": {
+      "type": "volt-charge",
+      "settings": {
+        "speed": 5,
+        "autoplay": true,
+        "slant": true
+      }
+    },
+    "tape": {
+      "type": "marquee",
+      "settings": {
+        "size": "medium",
+        "scheme": "accent"
+      }
+    },
+    "new": {
+      "type": "volt-grid",
+      "settings": {
+        "pick": "new",
+        "limit": 8,
+        "columns": 4,
+        "scheme": "base"
+      }
+    },
+    "promises": {
+      "type": "highlights",
+      "settings": {
+        "scheme": "base"
+      }
+    },
+    "deals": {
+      "type": "volt-grid",
+      "settings": {
+        "pick": "sale",
+        "limit": 4,
+        "columns": 4,
+        "scheme": "surface"
+      }
+    },
+    "reviews": {
+      "type": "testimonials",
+      "settings": {
+        "scheme": "base"
+      }
+    },
+    "news": {
+      "type": "newsletter",
+      "settings": {
+        "scheme": "surface"
+      }
+    }
+  },
+  "order": [
+    "hero",
+    "tape",
+    "new",
+    "promises",
+    "deals",
+    "reviews",
+    "news"
+  ]
+}
