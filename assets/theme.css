@@ -9,6 +9,8 @@ h1, h2, h3, .h-display { font-weight: var(--fw-head); letter-spacing: -.01em; }
 
 /* ---------- buttons with one cut corner ---------- */
 .button { border-radius: 0; clip-path: polygon(0 0, calc(100% - var(--cut)) 0, 100% var(--cut), 100% 100%, var(--cut) 100%, 0 calc(100% - var(--cut))); gap: .6rem; font-weight: 600; }
+/* A button drawn by its border (outline) keeps square corners: the cut would leave two gaps in its line. */
+.button--outline, .button--ghost { clip-path: none; }
 .button:not(.button--outline):not(.button--ghost) { background: var(--c-accent); color: var(--c-on-accent); border-color: var(--c-accent); }
 .button:not(.button--outline):not(.button--ghost):hover { background: var(--c-text); border-color: var(--c-text); color: var(--c-bg); }
 [dir="rtl"] .button .icon { transform: scaleX(-1); }
@@ -92,7 +94,7 @@ main { overflow-x: clip; }
 .vg__card:hover { background: var(--c-surface); }
 .vg__card:hover::after { opacity: 1; }
 .vg__pic { position: relative; display: block; aspect-ratio: 1; overflow: hidden; background: var(--c-surface); }
-.vg__pic img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; transition: opacity .5s, transform .8s var(--ease-out); }
+.vg__pic img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: contain; transition: opacity .5s, transform .8s var(--ease-out); }
 .vg__alt { opacity: 0; }
 .vg__card:hover .vg__alt { opacity: 1; }
 .vg__card:hover .vg__pic img { transform: scale(1.04); }
@@ -126,3 +128,10 @@ main { overflow-x: clip; }
 
 /* a dark logo would vanish on the night page: it is shown in white */
 .site-header__logo img { filter: brightness(0) invert(1); }
+
+/* Product page: words on a dark charged card with a lime blade edge and cut corner. */
+.product[data-layout="panel"] .product__info { background: var(--c-surface); border-inline-start: 3px solid var(--c-accent); clip-path: polygon(0 0, calc(100% - 1.75rem) 0, 100% 1.75rem, 100% 100%, 0 100%); }
+.product__main { background: radial-gradient(60% 60% at 50% 55%, color-mix(in srgb, var(--c-accent) 14%, transparent), transparent 70%), var(--c-surface); }
+.product__title { text-transform: uppercase; }
+.product .stock { color: var(--c-accent); }
+.product__promises li svg { color: var(--c-accent); }
