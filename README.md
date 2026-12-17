@@ -3,8 +3,8 @@
 <p align="center"><em>Night black with one electric lime: slides wiped in by a diagonal blade, slanted edges, a lime tape and numbered product panels. For electronics, gaming and gadgets.</em></p>
 
 <p align="center">
-  <a href="https://github.com/jenexio/volt-theme/releases/latest/download/volt-theme-1.1.0.zip"><img alt="Download" src="https://img.shields.io/badge/download-volt--theme--1.1.0.zip-c6ff3d?style=flat-square"></a>
-  <img alt="Version" src="https://img.shields.io/badge/version-1.1.0-eef0f4?style=flat-square">
+  <a href="https://github.com/jenexio/volt-theme/releases/latest/download/volt-theme-1.2.0.zip"><img alt="Download" src="https://img.shields.io/badge/download-volt--theme--1.2.0.zip-c6ff3d?style=flat-square"></a>
+  <img alt="Version" src="https://img.shields.io/badge/version-1.2.0-eef0f4?style=flat-square">
   <img alt="Languages" src="https://img.shields.io/badge/languages-FR%20%C2%B7%20EN%20%C2%B7%20AR-eef0f4?style=flat-square">
   <img alt="Licence" src="https://img.shields.io/badge/licence-MIT-eef0f4?style=flat-square">
 </p>
@@ -54,7 +54,7 @@ The slider takes the store's slides (Marketing → Slides). When there are fewer
 
 ## Install
 
-1. Download [`volt-theme-1.1.0.zip`](https://github.com/jenexio/volt-theme/releases/latest/download/volt-theme-1.1.0.zip).
+1. Download [`volt-theme-1.2.0.zip`](https://github.com/jenexio/volt-theme/releases/latest/download/volt-theme-1.2.0.zip).
 2. In Jenexio: **Online store → Themes → Add a theme → Import a zip**.
 3. Open **Personnaliser** to set the colours, fonts and sections, then **Publish**.
 
@@ -75,6 +75,14 @@ templates/   which sections each page shows
 Edit them in Jenexio's code editor, or here, then zip these folders and import the zip again.
 
 ## Changes
+
+**1.2.0**
+
+- On phones the hero picture is always shown whole.
+- The marquee band runs straight.
+- Pictures in this README come from a demo store with products of the theme's own trade.
+- Arabic: sale badges read « -20% », words are never pulled apart by letter spacing, and English titles keep their word order.
+- The « In stock » green stays readable on dark and light colours.
 
 **1.1.0**
 
