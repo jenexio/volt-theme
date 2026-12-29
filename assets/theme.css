@@ -127,8 +127,6 @@ main { overflow-x: clip; }
   .vc__title span, .vc__body, .vc__actions, .vc__num { opacity: 1 !important; transform: none !important; }
 }
 
-/* a dark logo would vanish on the night page: it is shown in white */
-.site-header__logo img { filter: brightness(0) invert(1); }
 
 /* Product page: words on a dark charged card with a lime blade edge and cut corner. */
 .product[data-layout="panel"] .product__info { background: var(--c-surface); border-inline-start: 3px solid var(--c-accent); clip-path: polygon(0 0, calc(100% - 1.75rem) 0, 100% 1.75rem, 100% 100%, 0 100%); }
